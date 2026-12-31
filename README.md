@@ -20,6 +20,8 @@ Students can:
 ---
 
 ## Repository Structure
+
+```
 EduByAmjad_Grok/
 
 ├── 01-Microeconomics/          # Consumer surplus, market structures, cost curves, etc.
@@ -33,7 +35,7 @@ EduByAmjad_Grok/
 ├── Templates/                  # Blank interactive notebooks to create your own models
 
 └── Datasets/                   # Supporting data files used in the videos
----
+```
 
 ## How to Use
 
