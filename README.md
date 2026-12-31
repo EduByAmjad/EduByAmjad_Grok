@@ -54,7 +54,6 @@ EduByAmjad_Grok/
 
 ## Getting Started
 
-```bash
 # Clone the repository
 git clone https://github.com/EduByAmjad/EduByAmjad_Grok.git
 cd EduByAmjad_Grok
@@ -71,9 +70,7 @@ npm run build
 ## How to Use With the Videos
 
  1. Open a lesson on the EduByAmjad YouTube channel
-
  2. Open the corresponding simulation or notebook
-
  3. Change parameters and observe the model's response
 
     Keep the video and the simulation side by side
