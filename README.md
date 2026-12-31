@@ -116,7 +116,7 @@ Please retain credit to **EduByAmjad (Dr. Syed Amjad Ali Shah)** when using the 
 
 ## Acknowledgments
 
-This Build Studio project was developed with assistance from **Grok** (built by xAI).
+This Build Studio project was developed with assistance from **Grok** (built by xAI). The project was built with Grok's Build feature and exported directly to GitHub.
 
 ---
 
