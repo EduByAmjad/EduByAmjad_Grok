@@ -1,21 +1,28 @@
-# EduByAmjad_Grok
+# EduByAmjad — Interactive Simulation Studio
 
-**Build Studio – Interactive Simulation Studio powered by Grok**  
-Created for [EduByAmjad](https://www.youtube.com/@EduByAmjadOfficial)
+**Build Studio** — an interactive web application for building, exploring, and experimenting with economic models.
 
-This repository contains the **Build Studio** project — an interactive educational toolkit designed to help students and teachers **build, explore, and experiment** with economic models using Wolfram Mathematica, developed with assistance from Grok (xAI).
+Part of the **EduByAmjad** ecosystem by **Dr. Syed Amjad Ali Shah** (Ph.D. Economics, Quaid-i-Azam University).
 
 ---
 
-## What is Build Studio?
+## What This Repository Is
 
-Build Studio turns static textbook graphs into **living, interactive simulations**.
+An **interactive simulation studio** — a web application where students and teachers can manipulate economic models, change parameters in real time, and explore phase diagrams, comparative statics, and dynamic systems.
 
-Students can:
-- Change parameters in real time and instantly see the results
-- Rebuild models from the ground up
-- Explore phase diagrams, comparative statics, and dynamic systems
-- Work side-by-side with the corresponding EduByAmjad YouTube lessons
+This repository contains the **application code** (TypeScript, Vite, Node.js). It is separate from the **Mathematica notebooks** repository, which holds the downloadable `.nb` files that accompany each video.
+
+| Repository | Contents |
+|---|---|
+| **[EduByAmjad-code](https://github.com/EduByAmjad/EduByAmjad-code)** | Mathematica `.nb` notebooks, datasets, and `.txt` equivalents — the code behind each video |
+| **EduByAmjad_Grok** (this repo) | The interactive web application — Build Studio |
+
+## Intended Features
+
+- **Parameter manipulation** — change a model's parameters and see the results update live
+- **Phase diagrams and comparative statics** — visual exploration of economic systems
+- **Step-by-step model building** — rebuild models from first principles
+- **Lesson integration** — designed to be used alongside the corresponding EduByAmjad YouTube lessons
 
 ---
 
@@ -23,35 +30,53 @@ Students can:
 
 ```
 EduByAmjad_Grok/
-
-├── 01-Microeconomics/          # Consumer surplus, market structures, cost curves, etc.
-
-├── 02-Macroeconomics/          # IS-LM, Solow growth, multipliers, etc.
-
-├── 03-Econometrics/            # OLS from scratch, diagnostics, data simulation
-
-├── 04-Mathematical-Economics/  # Optimization, eigenvalues, dynamic systems
-
-├── Templates/                  # Blank interactive notebooks to create your own models
-
-└── Datasets/                   # Supporting data files used in the videos
+├── src/ # Application source (TypeScript)
+├── server/ # Server-side code
+├── public/ # Static assets
+├── migrations/ # Database migrations (auth)
+├── scripts/ # Build and utility scripts
+├── screenshots/ # Application screenshots
+├── attachments/ # Supporting files
+├── AGENTS.md # Development agent guidance
+├── package.json # Node.js dependencies
+├── vite.config.ts # Vite build configuration
+├── tsconfig.json # TypeScript configuration
+└── vercel.json # Deployment configuration
 ```
 
-## How to Use
-
-1. Clone or download this repository
-2. Open any `.nb` file in **Wolfram Mathematica** (or the free Wolfram Player)
-3. Watch the matching video on the [EduByAmjad YouTube Channel](https://www.youtube.com/@EduByAmjadOfficial)
-4. Interact with the controls, change parameters, and rebuild the model yourself
-
-> **Recommended workflow:** Keep the Mathematica notebook and the EduByAmjad video open side-by-side.
-
----
+> **Note:** This is a web application repository. The Mathematica notebooks and datasets are in [EduByAmjad-code](https://github.com/EduByAmjad/EduByAmjad-code).
 
 ## Requirements
 
-- Wolfram Mathematica (recommended) or free Wolfram Player
-- Basic familiarity with Mathematica is helpful but not required — notebooks include clear step-by-step guidance
+- **Node.js** (for building and running the application)
+- **Wolfram Mathematica** or free **Wolfram Player** (for the companion notebooks in EduByAmjad-code)
+- A modern web browser
+
+## Getting Started
+
+```bash
+# Clone the repository
+git clone https://github.com/EduByAmjad/EduByAmjad_Grok.git
+cd EduByAmjad_Grok
+
+# Install dependencies
+npm install
+
+# Run the development server
+npm run dev
+
+# Build for production
+npm run build
+
+## How to Use With the Videos
+
+ 1. Open a lesson on the EduByAmjad YouTube channel
+
+ 2. Open the corresponding simulation or notebook
+
+ 3. Change parameters and observe the model's response
+
+    Keep the video and the simulation side by side
 
 ---
 
