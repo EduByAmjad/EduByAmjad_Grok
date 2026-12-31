@@ -20,7 +20,19 @@ Students can:
 ---
 
 ## Repository Structure
+EduByAmjad_Grok/
 
+├── 01-Microeconomics/          # Consumer surplus, market structures, cost curves, etc.
+
+├── 02-Macroeconomics/          # IS-LM, Solow growth, multipliers, etc.
+
+├── 03-Econometrics/            # OLS from scratch, diagnostics, data simulation
+
+├── 04-Mathematical-Economics/  # Optimization, eigenvalues, dynamic systems
+
+├── Templates/                  # Blank interactive notebooks to create your own models
+
+└── Datasets/                   # Supporting data files used in the videos
 ---
 
 ## How to Use
