@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "EduByAmjad — See the model move",
+      "hasCanvas": false,
+      "bodyTextLen": 2080,
+      "bodyTextHash": "488cd585519b38ade979699a9401c669622f38a3afee84c19c974fc569a43176",
+      "bodyTextPrefix": "Skip to content EduByAmjad Studio Syllabus About ECONOMICS · ECO",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "EduByAmjad — See the model move",
+      "hasCanvas": false,
+      "bodyTextLen": 2040,
+      "bodyTextHash": "ea441892089064dc01bf97f56515fd5975011fe754ed0151f612f0487fe13acb",
+      "bodyTextPrefix": "Skip to content EduByAmjad ECONOMICS · ECONOMETRICS · MATHEMATIC",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

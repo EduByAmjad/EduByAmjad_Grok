@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>EduByAmjad</title>
+    <style>
+      @font-face {
+        font-family: Fraunces;
+        font-weight: 600;
+        font-style: normal;
+        src: url("fonts/Fraunces-600.ttf") format("truetype");
+      }
+      @font-face {
+        font-family: "Source Sans 3";
+        font-weight: 600;
+        font-style: normal;
+        src: url("fonts/SourceSans3-600.ttf") format("truetype");
+      }
+      @font-face {
+        font-family: "Source Sans 3";
+        font-weight: 700;
+        font-style: normal;
+        src: url("fonts/SourceSans3-700.ttf") format("truetype");
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #f4efe4;
+      }
+      .card {
+        width: 1200px;
+        height: 630px;
+        background: #f4efe4;
+        color: #0b1f33;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .frame {
+        position: absolute;
+        inset: 28px;
+        border: 1.5px solid #c4a15b;
+        pointer-events: none;
+      }
+      .kicker {
+        font-family: "Source Sans 3", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        letter-spacing: 0.32em;
+        text-transform: uppercase;
+        color: #1b6b3a;
+        margin-bottom: 16px;
+      }
+      .word {
+        font-family: Fraunces, "Liberation Serif", serif;
+        font-weight: 600;
+        font-size: 104px;
+        letter-spacing: -0.035em;
+        line-height: 0.95;
+        color: #0b1f33;
+      }
+      .word .edu {
+        color: #1b6b3a;
+      }
+      .rule {
+        width: 148px;
+        height: 3px;
+        background: #c4a15b;
+        margin: 20px 0 14px;
+      }
+      .tag {
+        font-family: Fraunces, "Liberation Serif", serif;
+        font-weight: 600;
+        font-size: 30px;
+        letter-spacing: -0.02em;
+        color: #0b1f33;
+        margin-bottom: 22px;
+      }
+      svg.plot {
+        width: 560px;
+        height: 196px;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="frame" aria-hidden="true"></div>
+      <p class="kicker">Visual economics studio</p>
+      <h1 class="word"><span class="edu">Edu</span>ByAmjad</h1>
+      <div class="rule"></div>
+      <p class="tag">See the model move.</p>
+      <svg class="plot" viewBox="0 0 560 196" role="img" aria-label="Supply and demand">
+        <polygon points="150,126 286,90 150,52" fill="#1B6B3A" fill-opacity="0.18" />
+        <line x1="56" y1="168" x2="520" y2="168" stroke="#0B1F33" stroke-width="2" />
+        <line x1="56" y1="168" x2="56" y2="18" stroke="#0B1F33" stroke-width="2" />
+        <polyline
+          points="104,138 286,90 492,42"
+          fill="none"
+          stroke="#C4A15B"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <polyline
+          points="104,42 286,90 492,138"
+          fill="none"
+          stroke="#1B6B3A"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <circle cx="286" cy="90" r="6.5" fill="#C4A15B" stroke="#0B1F33" stroke-width="2" />
+        <text x="500" y="34" fill="#1B6B3A" font-family="Source Sans 3, sans-serif" font-size="20" font-weight="700">D</text>
+        <text x="500" y="150" fill="#C4A15B" font-family="Source Sans 3, sans-serif" font-size="20" font-weight="700">S</text>
+        <text x="34" y="22" fill="#3E5163" font-family="Source Sans 3, sans-serif" font-size="16" font-weight="700">P</text>
+        <text x="526" y="174" fill="#3E5163" font-family="Source Sans 3, sans-serif" font-size="16" font-weight="700">Q</text>
+      </svg>
+    </div>
+  </body>
+</html>
